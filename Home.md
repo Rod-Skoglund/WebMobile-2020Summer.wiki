@@ -43,9 +43,11 @@ ___
 
 7. **Fork any existing repository (Ex: https://github.com/angular/angular)**
 
-> As shown in the screenshot below, I am the owner of the repo and I am not able to create a Fork for this repo.
+> The following screen shots describe the Forking event.
 
-> ![Unsuccessful Fork attempt](https://github.com/Rod-Skoglund/WebMobile-2020Summer/blob/master/Web_Lesson1/Documentation/images/Unable_to_Fork.png)
+> ![Initial GitHub Repo](https://github.com/Rod-Skoglund/WebMobile-2020Summer/blob/master/Web_Lesson1/Documentation/images/GitBash-Forking1.png)
+
+> ![Initial GitHub Repo](https://github.com/Rod-Skoglund/WebMobile-2020Summer/blob/master/Web_Lesson1/Documentation/images/GitBash-Forking2.png)
 
 8. **Create a branch for your repo and make a pull request**
 
