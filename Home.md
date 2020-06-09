@@ -7,6 +7,8 @@ ___
 
 ## **Web-Lesson1**
 
+The Web_Lesson1 subfolder is the first ICP in the Web Programming section. It covers installation/upgrade of WebStorm and getting setup (if not already established) in GitHub. This assignment will also cover several GitHub activities to develop a safe way to contribute as a team working on a single project in GirtHub. 
+
 ### In Class Programming (ICP):
 1. **Show that you have WebStorm installed on your machine**
 > The following screen shots show that WebStorm was upgraded and the student version is installed on my Laptop:
