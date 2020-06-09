@@ -49,7 +49,23 @@ ___
 
 8. **Create a branch for your repo and make a pull request**
 
+> The following screenshots show (using Git Bash) the creation of a branch, adding a file to that branch, pushing the file to the branch and merging the branch back into the master branch.
+
+> ![Branching Part 1](https://github.com/Rod-Skoglund/WebMobile-2020Summer/blob/master/Web_Lesson1/Documentation/images/GitBash-Branching.png)
+
+> ![Branching Part 2](https://github.com/Rod-Skoglund/WebMobile-2020Summer/blob/master/Web_Lesson1/Documentation/images/GitBash-Branching2.png)
+
+> ![Branching Part 3](https://github.com/Rod-Skoglund/WebMobile-2020Summer/blob/master/Web_Lesson1/Documentation/images/GitBash-Branching3.png)
 
 9. **Create an issue and describe your pull request**
 
+> The following screenshots shows the creation and resolution of an issue within GitHub.
+
+> ![Fixing an Issue](https://github.com/Rod-Skoglund/WebMobile-2020Summer/blob/master/Web_Lesson1/Documentation/images/Issue.png)
+
 10. **Sync both local repositories with the source and documentation folders with the remote repository**
+
+> The following screenshots shows clone on my maching is in sync with the master on GitHub. I synchronize as I go so I don't lose my work.
+
+> ![Fixing an Issue](https://github.com/Rod-Skoglund/WebMobile-2020Summer/blob/master/Web_Lesson1/Documentation/images/SyncRepo.png)
+
