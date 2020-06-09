@@ -63,6 +63,16 @@ ___
 
 > ![Fixing an Issue](https://github.com/Rod-Skoglund/WebMobile-2020Summer/blob/master/Web_Lesson1/Documentation/images/Issue.png)
 
+> The following shows the full steps for starting and completing a Pull Request.
+
+> ![Created Pull Request](https://github.com/Rod-Skoglund/WebMobile-2020Summer/blob/master/Web_Lesson1/Documentation/images/GitHub-Starting-Pull-Request.png)
+
+> ![Opened Pull Request](https://github.com/Rod-Skoglund/WebMobile-2020Summer/blob/master/Web_Lesson1/Documentation/images/GitHub-Pull-Request.png)
+
+> ![Comparing Pull Request](https://github.com/Rod-Skoglund/WebMobile-2020Summer/blob/master/Web_Lesson1/Documentation/images/GitHub-Pull-Request2.png)
+
+> ![Accepting Pull Request merging](https://github.com/Rod-Skoglund/WebMobile-2020Summer/blob/master/Web_Lesson1/Documentation/images/GitHub-Pull-Request-Merged.png)
+
 10. **Sync both local repositories with the source and documentation folders with the remote repository**
 
 > The following screenshots shows clone on my maching is in sync with the master on GitHub. I synchronize as I go so I don't lose my work.
